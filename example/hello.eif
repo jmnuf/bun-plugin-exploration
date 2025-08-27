@@ -1,0 +1,15 @@
+
+HELLO :: 'Hello, World!`;
+
+salute :: fn (to: string) -> string {
+    return string_concat('Salutations, `, to);
+};
+
+teammate :: fn (name: string) -> string {
+    return string_concat('Foo, Bar: `, name);
+};
+
+dist :: fn (x1: number, y1: number, x2: number, y2: number) -> number {
+    return dist_vec2(vec2(x1, y1), vec2(x2, y2));
+};
+
